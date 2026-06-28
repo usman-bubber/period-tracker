@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description"
+            content="Track your menstrual cycle and fertility with CycleHealth — a smart, personalized period tracker for women’s wellness." />
+        <meta name="keywords"
+            content="period tracker, fertility calendar, ovulation tracker, women's health, menstrual cycle calculator" />
+        <meta name="author" content="CycleHealth" />
+        <title>Period Tracker</title>
+        <link rel="preload" as="image"
+            href="https://d22po4pjz3o32e.cloudfront.net/logo-image.svg" />
+        <link rel="stylesheet" href="includes/style.css">
+        <script src="https://cdn.tailwindcss.com"></script>
+    </head>
+
+    <body class="text-gray-800 bg-white font-sans antialiased">
+        <!-- Navbar -->
+        <header
+            class="fixed top-0 left-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-200 shadow-sm transition-all">
+            <div
+                class="max-w-7xl mx-auto flex items-center justify-between px-6 py-3">
+
+                <!-- Logo -->
+                <a href="#home" class="flex items-center gap-2">
+                    <img
+                        src="https://d22po4pjz3o32e.cloudfront.net/logo-image.svg"
+                        alt="CycleHealth Logo"
+                        class="h-10 transition-all duration-300" />
+                    <span
+                        class="font-semibold text-lg text-gray-800">Period
+                        Tracker</span>
+                </a>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex items-center gap-6">
+                    <a href="index.html"
+                        class="nav-link text-gray-700 hover:text-pink-600 font-medium">Home</a>
+                    <a href="#track"
+                        class="nav-link text-gray-700 hover:text-pink-600 font-medium">Track</a>
+                    <a href="#about"
+                        class="nav-link text-gray-700 hover:text-pink-600 font-medium">About</a>
+                    <a href="#blogs"
+                        class="nav-link text-gray-700 hover:text-pink-600 font-medium">Blogs</a>
+                    <a href="#contact"
+                        class="nav-link text-gray-700 hover:text-pink-600 font-medium">Contact</a>
+                    <a href="policy.html"
+                        class="nav-link text-gray-700 hover:text-pink-600 font-medium">Policy</a>
+                </nav>
+
+                <!-- Call to Action -->
+                <button
+                    class="hidden md:inline-block bg-pink-600 hover:bg-pink-700 text-white px-5 py-2 rounded-full text-sm font-medium transition">
+                    Period Tracker
+                </button>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-button"
+                    class="md:hidden text-gray-700 hover:text-pink-600 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor"
+                        stroke-width="2" viewBox="0 0 24 24"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu"
+                class="hidden md:hidden bg-white border-t border-gray-200 shadow-md">
+                <a href="#home"
+                    class="block px-6 py-3 nav-link text-gray-700 hover:bg-pink-50">Home</a>
+                <a href="#track"
+                    class="block px-6 py-3 nav-link text-gray-700 hover:bg-pink-50">Track</a>
+                <a href="#predict"
+                    class="block px-6 py-3 nav-link text-gray-700 hover:bg-pink-50">Predict</a>
+                <a href="#learn"
+                    class="block px-6 py-3 nav-link text-gray-700 hover:bg-pink-50">Learn</a>
+                <a href="#about"
+                    class="block px-6 py-3 nav-link text-gray-700 hover:bg-pink-50">About</a>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="max-w-4xl mx-auto px-6 py-32 space-y-8 bg-pink-50">
+            <h1
+                class="text-4xl font-bold text-pink-700 text-center mb-10">Privacy
+                Policy</h1>
+
+            <p class="text-gray-700 leading-relaxed">
+                <strong>Last Updated:</strong> November 12, 2025
+            </p>
+
+            <p class="text-gray-700 leading-relaxed">
+                At <strong>CycleHealth</strong>, your privacy and trust are our
+                top priorities. This Privacy Policy explains how we collect,
+                use, and protect your information when you use our website,
+                mobile application, and related services (collectively referred
+                to as the “Services”).
+            </p>
+
+            <h2 class="text-2xl font-semibold text-gray-900">1. Information We
+                Collect</h2>
+            <p class="text-gray-700 leading-relaxed">
+                We collect information to provide you with a personalized and
+                accurate experience.
+            </p>
+            <ul class="list-disc ml-6 text-gray-700 leading-relaxed">
+                <li><strong>Personal Information:</strong> Name, email, age, and
+                    cycle-related data you choose to share.</li>
+                <li><strong>Non-Personal Information:</strong> Device type,
+                    browser, usage patterns, and approximate location.</li>
+                <li><strong>Cookies:</strong> We use cookies to remember your
+                    preferences and improve user experience. You can disable
+                    cookies in your browser settings.</li>
+            </ul>
+
+            <h2 class="text-2xl font-semibold text-gray-900">2. How We Use Your
+                Information</h2>
+            <ul class="list-disc ml-6 text-gray-700 leading-relaxed">
+                <li>To predict menstrual cycles and provide fertility
+                    insights.</li>
+                <li>To personalize user experience and improve app
+                    functionality.</li>
+                <li>To send reminders, notifications, or updates (if you
+                    opt-in).</li>
+                <li>To analyze trends and enhance the quality of our
+                    Services.</li>
+            </ul>
+
+            <h2 class="text-2xl font-semibold text-gray-900">3. How We Protect
+                Your Data</h2>
+            <p class="text-gray-700 leading-relaxed">
+                We use advanced security technologies, including encryption and
+                secure storage methods, to protect your information. We never
+                sell or rent your data to third parties.
+            </p>
+
+            <h2 class="text-2xl font-semibold text-gray-900">4. Sharing of
+                Information</h2>
+            <p class="text-gray-700 leading-relaxed">
+                We may share limited, anonymized data with trusted partners or
+                analytics tools to improve our services. We never share
+                identifiable health or personal data without your explicit
+                consent.
+            </p>
+
+            <h2 class="text-2xl font-semibold text-gray-900">5. Your Rights</h2>
+            <ul class="list-disc ml-6 text-gray-700 leading-relaxed">
+                <li>You can request access to your data or ask us to delete it
+                    anytime.</li>
+                <li>You may opt out of marketing communications by clicking
+                    “Unsubscribe.”</li>
+                <li>If you are under 18, please use CycleHealth under parental
+                    guidance.</li>
+            </ul>
+
+            <h2 class="text-2xl font-semibold text-gray-900">6. Updates to This
+                Policy</h2>
+            <p class="text-gray-700 leading-relaxed">
+                We may update this Privacy Policy from time to time. The revised
+                version will be posted on this page with an updated date.
+            </p>
+
+            <h2 class="text-2xl font-semibold text-gray-900">7. Contact Us</h2>
+            <p class="text-gray-700 leading-relaxed">
+                If you have any questions or concerns about our Privacy Policy,
+                please contact us at:
+            </p>
+            <p class="text-gray-700 font-medium">
+                📧 <a href="mailto:info@cyclehealth.com"
+                    class="text-pink-600 hover:underline">info@cyclehealth.com</a>
+            </p>
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-white py-12 px-6 border-t border-gray-200">
+            <div
+                class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between gap-8">
+                <!-- Logo -->
+                <div
+                    class="flex flex-col md:flex-row items-start md:items-center gap-4 md:gap-8">
+                    <a href="#" class="flex items-center gap-2">
+                        <img
+                            src="https://d22po4pjz3o32e.cloudfront.net/logo-image.svg"
+                            alt="CycleHealth Logo" class="h-10">
+                        <span
+                            class="font-semibold text-lg text-gray-900">CycleHealth</span>
+                    </a>
+                </div>
+
+                <!-- Links Section -->
+                <div
+                    class="grid grid-cols-1 sm:grid-cols-3 gap-8 flex-1 text-left">
+                    <!-- Shop -->
+                    <div>
+                        <h4 class="font-semibold mb-3 text-gray-900">SHOP</h4>
+                        <ul class="space-y-1 text-gray-600">
+                            <li><a href="#"
+                                    class="hover:text-pink-600 transition">Drinks</a></li>
+                            <li><a href="#"
+                                    class="hover:text-pink-600 transition">Gift
+                                    Cards</a></li>
+                            <li><a href="#"
+                                    class="hover:text-pink-600 transition">Store
+                                    Locator</a></li>
+                            <li><a href="#"
+                                    class="hover:text-pink-600 transition">Refer
+                                    a Friend</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Help -->
+                    <div>
+                        <h4 class="font-semibold mb-3 text-gray-900">HELP</h4>
+                        <ul class="space-y-1 text-gray-600">
+                            <li><a href="#"
+                                    class="hover:text-pink-600 transition">Contact
+                                    Us</a></li>
+                            <li><a href="#"
+                                    class="hover:text-pink-600 transition">FAQ</a></li>
+                            <li><a href="#"
+                                    class="hover:text-pink-600 transition">Accessibility</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- About -->
+                    <div>
+                        <h4 class="font-semibold mb-3 text-gray-900">ABOUT</h4>
+                        <ul class="space-y-1 text-gray-600">
+                            <li><a href="#"
+                                    class="hover:text-pink-600 transition">Our
+                                    Story</a></li>
+                            <li><a href="#"
+                                    class="hover:text-pink-600 transition">CycleHealth
+                                    Digest</a></li>
+                            <li><a href="#"
+                                    class="hover:text-pink-600 transition">Ingredients</a></li>
+                            <li><a href="#"
+                                    class="hover:text-pink-600 transition">Health
+                                    Tips</a></li>
+                            <li><a href="#"
+                                    class="hover:text-pink-600 transition">Press</a></li>
+                            <li><a href="#"
+                                    class="hover:text-pink-600 transition">Careers</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Newsletter & Social -->
+                <div class="flex flex-col gap-4 md:items-end">
+                    <p class="text-gray-900 font-medium">Sign up to get 10% off
+                        your first order</p>
+                    <div class="flex gap-2">
+                        <input type="email" placeholder="Your Email Address"
+                            class="px-4 py-2 border border-gray-300 rounded-l-lg focus:outline-none focus:ring-2 focus:ring-pink-500">
+                        <button
+                            class="bg-pink-600 hover:bg-pink-700 text-white px-4 py-2 rounded-r-lg font-medium transition">
+                            Subscribe
+                        </button>
+                    </div>
+                    <div class="flex gap-4 mt-2">
+                        <a href="#"
+                            class="text-gray-600 hover:text-pink-600 transition"
+                            aria-label="Instagram">
+                            <svg class="w-6 h-6" fill="currentColor"
+                                viewBox="0 0 24 24"><path
+                                    d="M7.75 2h8.5A5.75 5.75 0 0122 7.75v8.5A5.75 5.75 0 0116.25 22h-8.5A5.75 5.75 0 012 16.25v-8.5A5.75 5.75 0 017.75 2zm0 1.5A4.25 4.25 0 003.5 7.75v8.5A4.25 4.25 0 007.75 20.5h8.5a4.25 4.25 0 004.25-4.25v-8.5A4.25 4.25 0 0016.25 3.5h-8.5zm8.75 2a.75.75 0 110 1.5.75.75 0 010-1.5zM12 7a5 5 0 110 10 5 5 0 010-10zm0 1.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7z" /></svg>
+                        </a>
+                        <a href="#"
+                            class="text-gray-600 hover:text-pink-600 transition"
+                            aria-label="Facebook">
+                            <svg class="w-6 h-6" fill="currentColor"
+                                viewBox="0 0 24 24"><path
+                                    d="M22 12a10 10 0 10-11.5 9.87v-6.99H8v-2.88h2.5V9.5a3.5 3.5 0 013.5-3.5h2.5v2.88h-2.5c-.69 0-.5.33-.5.5v1.62h3l-.5 2.88h-2.5v6.99A10 10 0 0022 12z" /></svg>
+                        </a>
+                        <a href="#"
+                            class="text-gray-600 hover:text-pink-600 transition"
+                            aria-label="Twitter">
+                            <svg class="w-6 h-6" fill="currentColor"
+                                viewBox="0 0 24 24"><path
+                                    d="M22 5.92a8.38 8.38 0 01-2.36.65 4.15 4.15 0 001.82-2.28 8.27 8.27 0 01-2.63 1 4.13 4.13 0 00-7.04 3.76A11.7 11.7 0 013 4.79a4.12 4.12 0 001.28 5.5 4.1 4.1 0 01-1.87-.52v.05a4.14 4.14 0 003.3 4.05 4.18 4.18 0 01-1.86.07 4.14 4.14 0 003.86 2.88 8.28 8.28 0 01-5.12 1.77A8.32 8.32 0 012 19.54a11.7 11.7 0 006.29 1.84c7.55 0 11.68-6.26 11.68-11.68l-.01-.53A8.18 8.18 0 0022 5.92z" /></svg>
+                        </a>
+                        <a href="#"
+                            class="text-gray-600 hover:text-pink-600 transition"
+                            aria-label="LinkedIn">
+                            <svg class="w-6 h-6" fill="currentColor"
+                                viewBox="0 0 24 24"><path
+                                    d="M19 0h-14a5 5 0 00-5 5v14a5 5 0 005 5h14a5 5 0 005-5v-14a5 5 0 00-5-5zm-11 19h-3v-9h3v9zm-1.5-10.25a1.75 1.75 0 110-3.5 1.75 1.75 0 010 3.5zm13.5 10.25h-3v-4.75c0-1.13-.02-2.58-1.57-2.58-1.57 0-1.81 1.22-1.81 2.49V19h-3v-9h2.88v1.23h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.6 2 3.6 4.59V19z" /></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Footer -->
+            <div
+                class="mt-10 flex flex-col md:flex-row justify-between items-center gap-4 border-t border-gray-200 pt-6 text-gray-500 text-sm">
+                <p>© 2025 CycleHealth. All Rights Reserved</p>
+                <div class="flex gap-4">
+                    <a href="#" class="hover:underline">Terms of Service</a>
+                    <a href="#" class="hover:underline">Privacy Policy</a>
+                    <a href="#" class="hover:underline">Do Not Sell My
+                        Information</a>
+                </div>
+            </div>
+        </footer>
+        <script src="includes/script.js"></script>
+    </body>
+</html>

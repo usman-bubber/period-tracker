@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description"
+            content="Track your menstrual cycle and fertility with CycleHealth — a smart, personalized period tracker for women’s wellness." />
+        <meta name="keywords"
+            content="period tracker, fertility calendar, ovulation tracker, women's health, menstrual cycle calculator" />
+        <meta name="author" content="CycleHealth" />
+        <title>Period Tracker</title>
+        <link rel="preload" as="image"
+            href="https://d22po4pjz3o32e.cloudfront.net/logo-image.svg" />
+        <link rel="stylesheet" href="includes/style.css">
+        <script src="https://cdn.tailwindcss.com"></script>
+    </head>
+
+    <body class="text-gray-800 bg-white font-sans antialiased">
+        <!-- Navbar -->
+        <header
+            class="fixed top-0 left-0 w-full z-50 bg-white/90 backdrop-blur-md border-b border-gray-200 shadow-sm transition-all">
+            <div
+                class="max-w-7xl mx-auto flex items-center justify-between px-6 py-3">
+
+                <!-- Logo -->
+                <a href="#home" class="flex items-center gap-2">
+                    <img
+                        src="https://d22po4pjz3o32e.cloudfront.net/logo-image.svg"
+                        alt="CycleHealth Logo"
+                        class="h-10 transition-all duration-300" />
+                    <span
+                        class="font-semibold text-lg text-gray-800">Period
+                        Tracker</span>
+                </a>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex items-center gap-6">
+                    <a href="#home"
+                        class="nav-link text-gray-700 hover:text-pink-600 font-medium">Home</a>
+                    <a href="#track"
+                        class="nav-link text-gray-700 hover:text-pink-600 font-medium">Track</a>
+                    <a href="#about"
+                        class="nav-link text-gray-700 hover:text-pink-600 font-medium">About</a>
+                    <a href="#blogs"
+                        class="nav-link text-gray-700 hover:text-pink-600 font-medium">Blogs</a>
+                    <a href="#contact"
+                        class="nav-link text-gray-700 hover:text-pink-600 font-medium">Contact</a>
+                    <a href="policy.html"
+                        class="nav-link text-gray-700 hover:text-pink-600 font-medium">Policy</a>
+                </nav>
+
+                <!-- Call to Action -->
+                <button
+                    class="hidden md:inline-block bg-pink-600 hover:bg-pink-700 text-white px-5 py-2 rounded-full text-sm font-medium transition">
+                    <a href="#track">Period Tracker</a>
+                </button>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-button"
+                    class="md:hidden text-gray-700 hover:text-pink-600 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor"
+                        stroke-width="2" viewBox="0 0 24 24"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div id="mobile-menu"
+                class="hidden md:hidden bg-white border-t border-gray-200 shadow-md">
+                <a href="index.html"
+                    class="block px-6 py-3 nav-link text-gray-700 hover:bg-pink-50">Home</a>
+                <a href="#track"
+                    class="block px-6 py-3 nav-link text-gray-700 hover:bg-pink-50">Track</a>
+                <a href="#predict"
+                    class="block px-6 py-3 nav-link text-gray-700 hover:bg-pink-50">Predict</a>
+                <a href="#learn"
+                    class="block px-6 py-3 nav-link text-gray-700 hover:bg-pink-50">Learn</a>
+                <a href="#about"
+                    class="block px-6 py-3 nav-link text-gray-700 hover:bg-pink-50">About</a>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section id="home"
+            class="relative pt-32 pb-24 text-center px-6 bg-gradient-to-b from-pink-50 to-white 
+          md:bg-[url('images/coverphoto.png')] 
+          md:bg-cover md:bg-center md:bg-no-repeat overflow-hidden">
+
+            <!-- Overlay for better readability -->
+            <div
+                class="absolute inset-0 bg-white/70 md:bg-white/60 backdrop-blur-sm"></div>
+
+            <div class="relative max-w-3xl mx-auto z-10">
+                <h1
+                    class="text-4xl md:text-5xl font-extrabold leading-tight mb-6 text-gray-800 drop-shadow-sm">
+                    Track your
+                    <span
+                        class="text-transparent bg-clip-text bg-gradient-to-r from-pink-600 to-rose-500">menstrual
+                        cycle</span>,
+                    <span
+                        class="text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-indigo-500">fertility
+                        window</span>,
+                    and
+                    <span
+                        class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-500 to-blue-500">ovulation
+                        days</span>
+                    with precision
+                </h1>
+
+                <p
+                    class="text-gray-700/90 text-lg md:text-xl mb-8 leading-relaxed">
+                    <span class="font-semibold text-pink-700">CycleHealth</span>
+                    is a modern
+                    <span class="font-medium text-pink-600">period & fertility
+                        tracker</span> designed for women
+                    who want to understand their body’s rhythm, optimize
+                    wellness, and predict cycles effortlessly.
+                    From <span class="text-indigo-500 font-medium">cycle
+                        prediction</span> to personalized insights,
+                    gain a holistic view of your reproductive health.
+                </p>
+
+                <div class="flex justify-center gap-4 flex-wrap">
+                    <button
+                        class="bg-gradient-to-r from-pink-600 to-rose-500 hover:from-pink-700 hover:to-rose-600 text-white px-8 py-3 rounded-full text-sm md:text-base font-semibold shadow-lg hover:shadow-xl transition-transform transform hover:-translate-y-1">
+                        Start Tracking
+                    </button>
+                    <button
+                        class="border border-pink-500 text-pink-600 hover:bg-pink-50/80 px-8 py-3 rounded-full text-sm md:text-base font-semibold shadow-md hover:shadow-lg transition-transform transform hover:-translate-y-1">
+                        Learn More
+                    </button>
+                    <p class="mt-8 text-gray-600 text-sm max-w-2xl mx-auto">
+                        Discover a trusted <span
+                            class="font-semibold text-pink-700">women’s health
+                            app</span>
+                        that empowers you to plan, track, and enhance your
+                        menstrual health effortlessly.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Period Tracker Tool -->
+        <section class="py-20 bg-pink-50 px-6" id="track">
+            <div
+                class="max-w-lg mx-auto bg-white shadow-lg rounded-2xl p-8 border border-pink-100">
+                <h2 class="text-2xl font-bold text-center mb-6 text-pink-700">
+                    Women's Period & Fertility Tool
+                </h2>
+
+                <label for="age"
+                    class="block font-semibold text-gray-700 mt-2">Your
+                    Age</label>
+                <input
+                    type="number"
+                    id="age"
+                    placeholder="Enter your age"
+                    min="10"
+                    max="60"
+                    class="w-full mt-1 p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-pink-500 outline-none" />
+
+                <label
+                    for="status"
+                    class="block font-semibold text-gray-700 mt-4">Marital
+                    Status</label>
+                <select
+                    id="status"
+                    class="w-full mt-1 p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-pink-500 outline-none">
+                    <option value>Select status</option>
+                    <option value="married">Married</option>
+                    <option value="unmarried">Unmarried</option>
+                </select>
+
+                <label
+                    for="periodStart"
+                    class="block font-semibold text-gray-700 mt-4">First Day of
+                    Last
+                    Period</label>
+                <input
+                    type="date"
+                    id="periodStart"
+                    class="w-full mt-1 p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-pink-500 outline-none" />
+
+                <button
+                    onclick="calculate()"
+                    class="mt-6 w-full bg-pink-600 hover:bg-pink-700 text-white py-3 rounded-lg font-semibold transition">
+                    Show Results
+                </button>
+
+                <div
+                    id="result"
+                    class="mt-6 p-4 rounded-lg bg-pink-50 border border-pink-200 text-gray-800 hidden"></div>
+
+                <div id="calendarContainer" class="mt-8 hidden"></div>
+
+                <p class="text-xs text-gray-500 mt-6 text-center">
+                    This tool provides estimates only — consult a doctor for
+                    medical
+                    advice.
+                </p>
+            </div>
+        </section>
+        
+        <!-- About Us Section -->
+        <section id="about" class="py-20 px-6 bg-white">
+            <div class="max-w-5xl mx-auto text-center mb-12">
+                <h2
+                    class="text-3xl md:text-4xl font-bold mb-4 text-gray-900">About
+                    CycleHealth</h2>
+                <p
+                    class="text-gray-600 text-lg max-w-3xl mx-auto leading-relaxed">
+                    CycleHealth is dedicated to empowering women to take control
+                    of their reproductive health.
+                    Our smart period and fertility tracker provides personalized
+                    insights, accurate predictions,
+                    and holistic wellness tips, making it easier to understand
+                    your unique body rhythm.
+                </p>
+            </div>
+            <div
+                class="max-w-6xl mx-auto grid md:grid-cols-3 gap-8 text-center">
+                <div
+                    class="p-6 bg-pink-50 rounded-2xl shadow hover:shadow-lg transition">
+                    <h3 class="font-semibold text-lg mb-2">Personalized
+                        Tracking</h3>
+                    <p class="text-gray-600 text-sm">Get predictions and
+                        insights tailored to your unique cycle and
+                        lifestyle.</p>
+                </div>
+                <div
+                    class="p-6 bg-pink-50 rounded-2xl shadow hover:shadow-lg transition">
+                    <h3 class="font-semibold text-lg mb-2">Holistic
+                        Wellness</h3>
+                    <p class="text-gray-600 text-sm">Learn about nutrition,
+                        fitness, and mindfulness that support hormonal
+                        balance.</p>
+                </div>
+                <div
+                    class="p-6 bg-pink-50 rounded-2xl shadow hover:shadow-lg transition">
+                    <h3 class="font-semibold text-lg mb-2">Expert Insights</h3>
+                    <p class="text-gray-600 text-sm">Access reliable,
+                        medically-informed advice to make smarter health
+                        decisions.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="py-20 bg-pink-50 px-6 overflow-hidden">
+            <div class="max-w-4xl mx-auto text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">What Our Users Say</h2>
+                <p class="text-gray-600">
+                    Real experiences from women who have taken control of their
+                    health.
+                </p>
+            </div>
+
+            <div class="relative max-w-6xl mx-auto">
+                <div
+                    id="testimonialSlider"
+                    class="flex gap-6 transition-transform duration-700 ease-in-out">
+                    <!-- 1 -->
+                    <div
+                        class="testimonial-card bg-white rounded-2xl shadow-md p-6 flex-shrink-0 w-full md:w-1/3 flex flex-col sm:flex-row items-center gap-4">
+                        <img
+                            src="https://d22po4pjz3o32e.cloudfront.net/placeholder-image.svg"
+                            alt="Avatar" class="w-20 h-20 rounded-full" />
+                        <div>
+                            <p
+                                class="font-medium text-gray-800 mb-2 text-sm sm:text-base">
+                                “This app helped me understand my body like
+                                never before!”
+                            </p>
+                            <h4 class="font-semibold">Sarah Martinez</h4>
+                            <p class="text-gray-500 text-sm">Health
+                                Researcher</p>
+                        </div>
+                    </div>
+
+                    <!-- 2 -->
+                    <div
+                        class="testimonial-card bg-white rounded-2xl shadow-md p-6 flex-shrink-0 w-full md:w-1/3 flex flex-col sm:flex-row items-center gap-4">
+                        <img
+                            src="https://d22po4pjz3o32e.cloudfront.net/placeholder-image.svg"
+                            alt="Avatar" class="w-20 h-20 rounded-full" />
+                        <div>
+                            <p
+                                class="font-medium text-gray-800 mb-2 text-sm sm:text-base">
+                                “Tracking my cycle became simple and
+                                stress-free.”
+                            </p>
+                            <h4 class="font-semibold">Emily Rodriguez</h4>
+                            <p class="text-gray-500 text-sm">Wellness Coach</p>
+                        </div>
+                    </div>
+
+                    <!-- 3 -->
+                    <div
+                        class="testimonial-card bg-white rounded-2xl shadow-md p-6 flex-shrink-0 w-full md:w-1/3 flex flex-col sm:flex-row items-center gap-4">
+                        <img
+                            src="https://d22po4pjz3o32e.cloudfront.net/placeholder-image.svg"
+                            alt="Avatar" class="w-20 h-20 rounded-full" />
+                        <div>
+                            <p
+                                class="font-medium text-gray-800 mb-2 text-sm sm:text-base">
+                                “Finally, a tracker that feels personal and
+                                empowering.”
+                            </p>
+                            <h4 class="font-semibold">Rachel Thompson</h4>
+                            <p class="text-gray-500 text-sm">Fertility
+                                Specialist</p>
+                        </div>
+                    </div>
+
+                    <!-- 4 -->
+                    <div
+                        class="testimonial-card bg-white rounded-2xl shadow-md p-6 flex-shrink-0 w-full md:w-1/3 flex flex-col sm:flex-row items-center gap-4">
+                        <img
+                            src="https://d22po4pjz3o32e.cloudfront.net/placeholder-image.svg"
+                            alt="Avatar" class="w-20 h-20 rounded-full" />
+                        <div>
+                            <p
+                                class="font-medium text-gray-800 mb-2 text-sm sm:text-base">
+                                “CycleHealth’s reminders keep me on track every
+                                month!”
+                            </p>
+                            <h4 class="font-semibold">Alicia Brown</h4>
+                            <p class="text-gray-500 text-sm">Marketing
+                                Executive</p>
+                        </div>
+                    </div>
+
+                    <!-- 5 -->
+                    <div
+                        class="testimonial-card bg-white rounded-2xl shadow-md p-6 flex-shrink-0 w-full md:w-1/3 flex flex-col sm:flex-row items-center gap-4">
+                        <img
+                            src="https://d22po4pjz3o32e.cloudfront.net/placeholder-image.svg"
+                            alt="Avatar" class="w-20 h-20 rounded-full" />
+                        <div>
+                            <p
+                                class="font-medium text-gray-800 mb-2 text-sm sm:text-base">
+                                “The predictions are so accurate—it’s like my
+                                body’s personal assistant!”
+                            </p>
+                            <h4 class="font-semibold">Jessica Lee</h4>
+                            <p class="text-gray-500 text-sm">UX Designer</p>
+                        </div>
+                    </div>
+
+                    <!-- 6 -->
+                    <div
+                        class="testimonial-card bg-white rounded-2xl shadow-md p-6 flex-shrink-0 w-full md:w-1/3 flex flex-col sm:flex-row items-center gap-4">
+                        <img
+                            src="https://d22po4pjz3o32e.cloudfront.net/placeholder-image.svg"
+                            alt="Avatar" class="w-20 h-20 rounded-full" />
+                        <div>
+                            <p
+                                class="font-medium text-gray-800 mb-2 text-sm sm:text-base">
+                                “I feel more confident managing my fertility
+                                naturally.”
+                            </p>
+                            <h4 class="font-semibold">Laura Kim</h4>
+                            <p class="text-gray-500 text-sm">Yoga Instructor</p>
+                        </div>
+                    </div>
+
+                    <!-- 7 -->
+                    <div
+                        class="testimonial-card bg-white rounded-2xl shadow-md p-6 flex-shrink-0 w-full md:w-1/3 flex flex-col sm:flex-row items-center gap-4">
+                        <img
+                            src="https://d22po4pjz3o32e.cloudfront.net/placeholder-image.svg"
+                            alt="Avatar" class="w-20 h-20 rounded-full" />
+                        <div>
+                            <p
+                                class="font-medium text-gray-800 mb-2 text-sm sm:text-base">
+                                “It’s so easy to use—everything is right where I
+                                need it.”
+                            </p>
+                            <h4 class="font-semibold">Priya Singh</h4>
+                            <p class="text-gray-500 text-sm">Student</p>
+                        </div>
+                    </div>
+
+                    <!-- 8 -->
+                    <div
+                        class="testimonial-card bg-white rounded-2xl shadow-md p-6 flex-shrink-0 w-full md:w-1/3 flex flex-col sm:flex-row items-center gap-4">
+                        <img
+                            src="https://d22po4pjz3o32e.cloudfront.net/placeholder-image.svg"
+                            alt="Avatar" class="w-20 h-20 rounded-full" />
+                        <div>
+                            <p
+                                class="font-medium text-gray-800 mb-2 text-sm sm:text-base">
+                                “Helps me plan my workouts around my cycle
+                                perfectly.”
+                            </p>
+                            <h4 class="font-semibold">Nina Patel</h4>
+                            <p class="text-gray-500 text-sm">Fitness Coach</p>
+                        </div>
+                    </div>
+
+                    <!-- 9 -->
+                    <div
+                        class="testimonial-card bg-white rounded-2xl shadow-md p-6 flex-shrink-0 w-full md:w-1/3 flex flex-col sm:flex-row items-center gap-4">
+                        <img
+                            src="https://d22po4pjz3o32e.cloudfront.net/placeholder-image.svg"
+                            alt="Avatar" class="w-20 h-20 rounded-full" />
+                        <div>
+                            <p
+                                class="font-medium text-gray-800 mb-2 text-sm sm:text-base">
+                                “The design feels calming and beautifully
+                                feminine.”
+                            </p>
+                            <h4 class="font-semibold">Maya Johnson</h4>
+                            <p class="text-gray-500 text-sm">Content Creator</p>
+                        </div>
+                    </div>
+
+                    <!-- 10 -->
+                    <div
+                        class="testimonial-card bg-white rounded-2xl shadow-md p-6 flex-shrink-0 w-full md:w-1/3 flex flex-col sm:flex-row items-center gap-4">
+                        <img
+                            src="https://d22po4pjz3o32e.cloudfront.net/placeholder-image.svg"
+                            alt="Avatar" class="w-20 h-20 rounded-full" />
+                        <div>
+                            <p
+                                class="font-medium text-gray-800 mb-2 text-sm sm:text-base">
+                                “CycleHealth gave me insights my doctor was
+                                impressed by!”
+                            </p>
+                            <h4 class="font-semibold">Hannah Wilson</h4>
+                            <p class="text-gray-500 text-sm">Medical Student</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Period Health Blog Section -->
+        <section class="py-20 bg-white px-6" id="blogs">
+            <div class="max-w-6xl mx-auto text-center mb-12">
+                <h2 class="text-3xl font-bold mb-4 text-gray-900">
+                    🩸 Latest Period Health Insights
+                </h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Stay informed with expert articles on menstrual health,
+                    wellness tips, and
+                    natural ways to balance your cycle.
+                </p>
+            </div>
+
+            <div class="grid gap-8 md:grid-cols-3">
+                <!-- Blog 1 -->
+                <article
+                    class="bg-pink-50 rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition duration-300 ease-in-out flex flex-col">
+                    <a href="#">
+                        <img src="images/blog2.jpg"
+                            alt="Understanding Your Menstrual Cycle"
+                            class="w-full h-56 object-cover" /></a>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="text-xl font-semibold mb-2 text-gray-900">
+                            <a
+                                href="#"
+                                class="hover:text-pink-600 transition duration-200"
+                                title="Understanding Your Menstrual Cycle">Understanding
+                                Your Menstrual Cycle: Phases & Signs</a>
+                        </h3>
+                        <p class="text-gray-600 mb-4 text-sm leading-relaxed">
+                            Learn how the four phases of your menstrual cycle
+                            affect your energy,
+                            emotions, and hormones — and how to work with your
+                            body, not against
+                            it.
+                        </p>
+                        <div class="mt-auto">
+                            <a
+                                href="#"
+                                class="text-pink-600 font-semibold hover:underline"
+                                aria-label="Read more about Understanding Your Menstrual Cycle">Read
+                                More →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Blog 2 -->
+                <article
+                    class="bg-pink-50 rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition duration-300 ease-in-out flex flex-col">
+                    <a href="#"><img
+                            src="images/blog3.jpg"
+                            alt="Natural Remedies for Menstrual Pain"
+                            class="w-full h-56 object-cover" /></a>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="text-xl font-semibold mb-2 text-gray-900">
+                            <a
+                                href="#"
+                                class="hover:text-pink-600 transition duration-200"
+                                title="Natural Remedies for Menstrual Pain">10
+                                Natural Remedies for Menstrual Pain Relief</a>
+                        </h3>
+                        <p class="text-gray-600 mb-4 text-sm leading-relaxed">
+                            From herbal teas to yoga poses, discover effective
+                            natural ways to
+                            reduce cramps and boost comfort during your period
+                            days.
+                        </p>
+                        <div class="mt-auto">
+                            <a
+                                href="#"
+                                class="text-pink-600 font-semibold hover:underline"
+                                aria-label="Read more about Natural Remedies for Menstrual Pain">Read
+                                More →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Blog 3 -->
+                <article
+                    class="bg-pink-50 rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition duration-300 ease-in-out flex flex-col">
+                    <a href="#"><img
+                            src="images/blog1.jpg"
+                            alt="Foods That Support Hormonal Balance"
+                            class="w-full h-56 object-cover" /></a>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="text-xl font-semibold mb-2 text-gray-900">
+                            <a
+                                href="#"
+                                class="hover:text-pink-600 transition duration-200"
+                                title="Foods That Support Hormonal Balance">Top
+                                Foods That Support Hormonal Balance During Your
+                                Cycle</a>
+                        </h3>
+                        <p class="text-gray-600 mb-4 text-sm leading-relaxed">
+                            Your diet plays a major role in hormonal health —
+                            see which foods help
+                            maintain balance and reduce PMS symptoms naturally.
+                        </p>
+                        <div class="mt-auto">
+                            <a
+                                href="#"
+                                class="text-pink-600 font-semibold hover:underline"
+                                aria-label="Read more about Foods That Support Hormonal Balance">Read
+                                More →</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Contact Us Section -->
+        <section id="contact" class="py-20 px-6 bg-pink-50">
+            <div class="max-w-5xl mx-auto text-center mb-12">
+                <h2
+                    class="text-3xl md:text-4xl font-bold mb-4 text-gray-900">Get
+                    in Touch</h2>
+                <p
+                    class="text-gray-600 text-lg max-w-3xl mx-auto leading-relaxed">
+                    Have questions, suggestions, or need support? We'd love to
+                    hear from you!
+                    Fill out the form below and our team will respond as soon as
+                    possible.
+                </p>
+            </div>
+            <div
+                class="max-w-3xl mx-auto bg-white rounded-2xl shadow-lg p-8 border border-pink-100">
+                <form class="flex flex-col gap-4" action="#" method="POST">
+                    <label class="block text-gray-700 font-semibold"
+                        for="name">Full Name</label>
+                    <input
+                        class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-pink-500 outline-none"
+                        type="text" id="name" name="name"
+                        placeholder="Your full name" required />
+
+                    <label class="block text-gray-700 font-semibold"
+                        for="email">Email Address</label>
+                    <input
+                        class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-pink-500 outline-none"
+                        type="email" id="email" name="email"
+                        placeholder="you@example.com" required />
+
+                    <label class="block text-gray-700 font-semibold"
+                        for="message">Message</label>
+                    <textarea
+                        class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-pink-500 outline-none"
+                        id="message" name="message" rows="5"
+                        placeholder="Write your message here..."
+                        required></textarea>
+
+                    <button type="submit"
+                        class="bg-pink-600 hover:bg-pink-700 text-white py-3 rounded-full font-semibold transition">
+                        Send Message
+                    </button>
+                </form>
+                <p class="text-xs text-gray-500 mt-4 text-center">
+                    We respect your privacy. Your information will never be
+                    shared.
+                </p>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-white py-12 px-6 border-t border-gray-200">
+            <div
+                class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between gap-8">
+                <!-- Logo -->
+                <div
+                    class="flex flex-col md:flex-row items-start md:items-center gap-4 md:gap-8">
+                    <a href="#" class="flex items-center gap-2">
+                        <img
+                            src="https://d22po4pjz3o32e.cloudfront.net/logo-image.svg"
+                            alt="CycleHealth Logo" class="h-10">
+                        <span
+                            class="font-semibold text-lg text-gray-900">CycleHealth</span>
+                    </a>
+                </div>
+
+                <!-- Links Section -->
+                <div
+                    class="grid grid-cols-1 sm:grid-cols-3 gap-8 flex-1 text-left">
+                    <!-- Shop -->
+                    <div>
+                        <h4 class="font-semibold mb-3 text-gray-900">SHOP</h4>
+                        <ul class="space-y-1 text-gray-600">
+                            <li><a href="#"
+                                    class="hover:text-pink-600 transition">Drinks</a></li>
+                            <li><a href="#"
+                                    class="hover:text-pink-600 transition">Gift
+                                    Cards</a></li>
+                            <li><a href="#"
+                                    class="hover:text-pink-600 transition">Store
+                                    Locator</a></li>
+                            <li><a href="#"
+                                    class="hover:text-pink-600 transition">Refer
+                                    a Friend</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Help -->
+                    <div>
+                        <h4 class="font-semibold mb-3 text-gray-900">HELP</h4>
+                        <ul class="space-y-1 text-gray-600">
+                            <li><a href="#"
+                                    class="hover:text-pink-600 transition">Contact
+                                    Us</a></li>
+                            <li><a href="#"
+                                    class="hover:text-pink-600 transition">FAQ</a></li>
+                            <li><a href="#"
+                                    class="hover:text-pink-600 transition">Accessibility</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- About -->
+                    <div>
+                        <h4 class="font-semibold mb-3 text-gray-900">ABOUT</h4>
+                        <ul class="space-y-1 text-gray-600">
+                            <li><a href="#"
+                                    class="hover:text-pink-600 transition">Our
+                                    Story</a></li>
+                            <li><a href="#"
+                                    class="hover:text-pink-600 transition">CycleHealth
+                                    Digest</a></li>
+                            <li><a href="#"
+                                    class="hover:text-pink-600 transition">Ingredients</a></li>
+                            <li><a href="#"
+                                    class="hover:text-pink-600 transition">Health
+                                    Tips</a></li>
+                            <li><a href="#"
+                                    class="hover:text-pink-600 transition">Press</a></li>
+                            <li><a href="#"
+                                    class="hover:text-pink-600 transition">Careers</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Newsletter & Social -->
+                <div class="flex flex-col gap-4 md:items-end">
+                    <p class="text-gray-900 font-medium">Sign up to get 10% off
+                        your first order</p>
+                    <div class="flex gap-2">
+                        <input type="email" placeholder="Your Email Address"
+                            class="px-4 py-2 border border-gray-300 rounded-l-lg focus:outline-none focus:ring-2 focus:ring-pink-500">
+                        <button
+                            class="bg-pink-600 hover:bg-pink-700 text-white px-4 py-2 rounded-r-lg font-medium transition">
+                            Subscribe
+                        </button>
+                    </div>
+                    <div class="flex gap-4 mt-2">
+                        <a href="#"
+                            class="text-gray-600 hover:text-pink-600 transition"
+                            aria-label="Instagram">
+                            <svg class="w-6 h-6" fill="currentColor"
+                                viewBox="0 0 24 24"><path
+                                    d="M7.75 2h8.5A5.75 5.75 0 0122 7.75v8.5A5.75 5.75 0 0116.25 22h-8.5A5.75 5.75 0 012 16.25v-8.5A5.75 5.75 0 017.75 2zm0 1.5A4.25 4.25 0 003.5 7.75v8.5A4.25 4.25 0 007.75 20.5h8.5a4.25 4.25 0 004.25-4.25v-8.5A4.25 4.25 0 0016.25 3.5h-8.5zm8.75 2a.75.75 0 110 1.5.75.75 0 010-1.5zM12 7a5 5 0 110 10 5 5 0 010-10zm0 1.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7z" /></svg>
+                        </a>
+                        <a href="#"
+                            class="text-gray-600 hover:text-pink-600 transition"
+                            aria-label="Facebook">
+                            <svg class="w-6 h-6" fill="currentColor"
+                                viewBox="0 0 24 24"><path
+                                    d="M22 12a10 10 0 10-11.5 9.87v-6.99H8v-2.88h2.5V9.5a3.5 3.5 0 013.5-3.5h2.5v2.88h-2.5c-.69 0-.5.33-.5.5v1.62h3l-.5 2.88h-2.5v6.99A10 10 0 0022 12z" /></svg>
+                        </a>
+                        <a href="#"
+                            class="text-gray-600 hover:text-pink-600 transition"
+                            aria-label="Twitter">
+                            <svg class="w-6 h-6" fill="currentColor"
+                                viewBox="0 0 24 24"><path
+                                    d="M22 5.92a8.38 8.38 0 01-2.36.65 4.15 4.15 0 001.82-2.28 8.27 8.27 0 01-2.63 1 4.13 4.13 0 00-7.04 3.76A11.7 11.7 0 013 4.79a4.12 4.12 0 001.28 5.5 4.1 4.1 0 01-1.87-.52v.05a4.14 4.14 0 003.3 4.05 4.18 4.18 0 01-1.86.07 4.14 4.14 0 003.86 2.88 8.28 8.28 0 01-5.12 1.77A8.32 8.32 0 012 19.54a11.7 11.7 0 006.29 1.84c7.55 0 11.68-6.26 11.68-11.68l-.01-.53A8.18 8.18 0 0022 5.92z" /></svg>
+                        </a>
+                        <a href="#"
+                            class="text-gray-600 hover:text-pink-600 transition"
+                            aria-label="LinkedIn">
+                            <svg class="w-6 h-6" fill="currentColor"
+                                viewBox="0 0 24 24"><path
+                                    d="M19 0h-14a5 5 0 00-5 5v14a5 5 0 005 5h14a5 5 0 005-5v-14a5 5 0 00-5-5zm-11 19h-3v-9h3v9zm-1.5-10.25a1.75 1.75 0 110-3.5 1.75 1.75 0 010 3.5zm13.5 10.25h-3v-4.75c0-1.13-.02-2.58-1.57-2.58-1.57 0-1.81 1.22-1.81 2.49V19h-3v-9h2.88v1.23h.04c.4-.76 1.38-1.56 2.84-1.56 3.04 0 3.6 2 3.6 4.59V19z" /></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Footer -->
+            <div
+                class="mt-10 flex flex-col md:flex-row justify-between items-center gap-4 border-t border-gray-200 pt-6 text-gray-500 text-sm">
+                <p>© 2025 CycleHealth. All Rights Reserved</p>
+                <div class="flex gap-4">
+                    <a href="#" class="hover:underline">Terms of Service</a>
+                    <a href="#" class="hover:underline">Privacy Policy</a>
+                    <a href="#" class="hover:underline">Do Not Sell My
+                        Information</a>
+                </div>
+            </div>
+        </footer>
+        <script src="includes/script.js"></script>
+    </body>
+</html>

@@ -1,0 +1,49 @@
+/* Calendar Styling */
+.calendar-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+.calendar-table th,
+.calendar-table td {
+  text-align: center;
+  padding: 0.6rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.375rem;
+}
+.calendar-table th {
+  background-color: #f9fafb;
+  font-weight: 600;
+}
+.period {
+  background-color: #fecaca; /* light red */
+  color: #991b1b;
+  font-weight: bold;
+}
+.fertile {
+  background-color: #bbf7d0; /* light green */
+  color: #166534;
+  font-weight: bold;
+}
+.ovulation {
+  background-color: #bfdbfe; /* light blue */
+  color: #1e3a8a;
+  font-weight: bold;
+  border: 2px solid #1e3a8a;
+}
+
+/* Better landscape feel for mobile */
+@media (max-width: 640px) {
+  .testimonial-card {
+    flex-direction: row !important;
+    align-items: center !important;
+    text-align: left !important;
+  }
+  .testimonial-card img {
+    width: 64px;
+    height: 64px;
+  }
+  .testimonial-card p {
+    font-size: 14px;
+  }
+}
